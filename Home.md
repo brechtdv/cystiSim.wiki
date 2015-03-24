@@ -1,7 +1,10 @@
 This is the home of the cystiSim Wiki. Click through to learn more about:
 
+* [Model entities and state variables](https://github.com/brechtdv/cystiSim/wiki/model-entities)  
+The two main model entities (agents) in `cystiSim` are pigs and humans.
+
 * [Model structure](https://github.com/brechtdv/cystiSim/wiki/model-structure)  
-cystiSim consists of 14 consecutive steps.
+`cystiSim` consists of 14 consecutive steps.
 
 * [Man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/man-to-pig-transmission)  
 learn how humans become infected.
