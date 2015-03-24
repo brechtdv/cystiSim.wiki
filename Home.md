@@ -1,9 +1,13 @@
-# cystiSim
-an agent-based model for _Taenia solium_ transmission and control
+This is the home of the cystiSim Wiki. Click through to learn more about:
 
-Learn more about
+* [Model structure](https://github.com/brechtdv/cystiSim/wiki/model-structure)  
+cystiSim consists of 14 consecutive steps.
 
-1. [Model structure](https://github.com/brechtdv/cystiSim/wiki/model-structure)
-1. [Man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/man-to-pig-transmission)
-1. [Pig to man transmission](https://github.com/brechtdv/cystiSim/wiki/pig-to-man-transmission)
-1. [Interventions](https://github.com/brechtdv/cystiSim/wiki/interventions)
+* [Man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/man-to-pig-transmission)  
+learn how humans become infected.
+
+* [Pig to man transmission](https://github.com/brechtdv/cystiSim/wiki/pig-to-man-transmission)  
+learn how pigs become infected.
+
+* [Interventions](https://github.com/brechtdv/cystiSim/wiki/interventions)  
+four interventions are currently available: human mass drug administration, pig oxfendazole treatment, and pig vaccination; these interventions can be implemented alone or in combination.
