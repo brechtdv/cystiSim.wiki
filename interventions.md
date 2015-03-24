@@ -2,12 +2,13 @@ Four interventions are currently available: human mass drug administration, pig 
 
 #### Human MDA
 
-**Implementation**
+##### Implementation
+
 ```r
 do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
 ```
 
-**Arguments**
+##### Arguments
 
 <table>
   <tr>
@@ -32,7 +33,7 @@ do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
   </tr>
 </table>
 
-**Details**
+##### Details
 
 * Eligible HT: have Taenia (mature, immature) and eligible age
 * Effective treatment is randomized based on efficacy and coverage, within eligible group
