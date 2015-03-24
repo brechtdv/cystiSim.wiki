@@ -1,6 +1,6 @@
 This is the home of the cystiSim Wiki. Click through to learn more about:
 
-* [Model structure](https://github.com/brechtdv/cystiSim/wiki/model-structure)  
+* [Model structure](https://github.com/brechtdv/cystiSim/wiki/cystiSim-model-structure)  
 cystiSim consists of 14 consecutive steps.
 
 * [Man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/man-to-pig-transmission)  
