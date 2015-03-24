@@ -13,23 +13,23 @@ do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
 <table>
   <tr>
     <td><code>x</code></td>
-    <td>object of class <code>cystiSim</code></td>
+    <td>Object of class <code>cystiSim</code></td>
   </tr>
   <tr>
     <td><code>efficacy</code></td>
-    <td></td>
+    <td>Presumed efficacy of tapeworm treatment, expressed as a decimal value.</td>
   </tr>
   <tr>
     <td><code>coverage</code></td>
-    <td></td>
+    <td>Presumed coverage of drug administration within eligible population, expressed as a decimal value.</td>
   </tr>
   <tr>
     <td><code>min.age</code></td>
-    <td></td>
+    <td>Minimum age for MDA, in months. Defaults to <code>0</code>, i.e., no lower age limit.</td>
   </tr>
   <tr>
     <td><code>max.age</code></td>
-    <td></td>
+    <td>Maximum age for MDA, in months. Defaults to <code>Inf</code>, i.e., no upper age limit.</td>
   </tr>
 </table>
 
