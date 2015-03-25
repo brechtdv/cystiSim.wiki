@@ -24,6 +24,7 @@ e2p  <- 0.00028
 mod <- initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p)
 
 ## update the model 240 cycles (=20 years)
+## this is a burn-in period, needed to obtain steady state
 mod <- update(mod, 240)
 
 ## apply mass drug administration
@@ -103,10 +104,14 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   ## treatment rounds
   do_oxf(efficacy = 1.00, coverage = 0.80) %>%
   do_vac(efficacy = 1.00, coverage = 0.80) %>%
+
   update(4) %>%
+
   do_oxf(efficacy = 1.00, coverage = 0.80) %>%
   do_vac(efficacy = 1.00, coverage = 0.80) %>%
+
   update(4) %>%
+
   do_oxf(efficacy = 1.00, coverage = 0.80) %>%
   do_vac(efficacy = 1.00, coverage = 0.80) %>%
 
