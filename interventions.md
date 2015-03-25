@@ -43,4 +43,16 @@ do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
 
 #### Pig oxfendazole treatment
 
+##### Implementation
+
+```r
+do_oxf(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
+```
+
 #### Pig vaccination
+
+##### Implementation
+
+```r
+do_vac(x, efficacy, coverage, interval = 4, immunity = Inf, min.age = 0, max.age = Inf)
+```
