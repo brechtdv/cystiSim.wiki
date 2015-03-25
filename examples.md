@@ -3,6 +3,7 @@ Some examples to get you started:
 * [Single intervention](#single-intervention)
 * [Single intervention (bis)](#single-intervention-bis)
 * [Combining interventions](#combining-interventions)
+* [Advanced settings](#advanced-settings)
 
 #### Single intervention
 
@@ -123,5 +124,13 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
 ## plot the cycles
 plot(mod, from = 200, start = 40)
 ```
-
 [[https://raw.githubusercontent.com/brechtdv/cystiSim-examples/master/fig/oxf-vac.png]]
+
+
+#### Advanced settings
+
+The intervention functions contain more advanced settings:
+* min, max age
+* immunity duration oxf treatment
+* immunity window vaccination
+* ...
