@@ -2,6 +2,7 @@ Some examples to get you started:
 
 * [Single intervention](#single-intervention)
 * [Single intervention (bis)](#single-intervention-bis)
+* [Combining interventions](#combining-interventions)
 
 #### Single intervention
 
@@ -69,3 +70,53 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   do_mda(efficacy = 0.70, coverage = 0.80) %>%
   update(120)
 ```
+
+#### Combining interventions
+
+You can combine interventions in a natural way
+
+```r
+## load the packages
+library(cystiSim)
+library(magrittr)
+
+## we will use the built-in datasets
+prevalence(pig_mbeya$cysti)
+prevalence(man_mbeya$taenia)
+
+## define transmission probabilities
+ph2m <- 0.00015
+pl2m <- 0.00011
+m2p  <- 0.00011
+e2p  <- 0.00028
+
+## first initiate the `cystiSim` object
+## .. then update the model 240 cycles (=20 years)
+## .. then apply three rounds of pig oxfendazole treatment and vaccination
+##    with four months' intervals
+## .. then update the model 120 more cycles (=10 years)
+mod <-
+initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
+  ## burnin
+  update(240) %>%
+
+  ## treatment rounds
+  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+  update(4) %>%
+  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+  update(4) %>%
+  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+
+  ## final update
+  update(120)
+```
+
+```r
+## plot the cycles
+plot(mod, from = 200, start = 40)
+```
+
+[[https://raw.githubusercontent.com/brechtdv/cystiSim-examples/master/fig/oxf-vac.png]]
