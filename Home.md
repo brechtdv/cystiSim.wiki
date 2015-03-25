@@ -14,3 +14,6 @@ Learn how pigs become infected.
 
 * [Interventions](https://github.com/brechtdv/cystiSim/wiki/interventions)  
 Three interventions are currently available: [human mass drug administration](https://github.com/brechtdv/cystiSim/wiki/interventions#human-mda), [pig oxfendazole treatment](https://github.com/brechtdv/cystiSim/wiki/interventions#pig-oxfendazole-treatment), and [pig vaccination](https://github.com/brechtdv/cystiSim/wiki/interventions#pig-vaccination). These interventions can be implemented alone or in combination.
+
+* [Examples](https://github.com/brechtdv/cystiSim/wiki/examples)  
+Some examples to get you started.
