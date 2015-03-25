@@ -2,49 +2,70 @@ The two main agents (model entities) in `cystiSim` are pigs and humans. Each of 
 
 #### Pigs
 
-* `age`  
-age of the pig in months
-
-* `cysti`  
-is pig infected with mature cysts?
-
-* `cysti_immature`  
-is pig infected with mature cysts?
-
-* `time_since_infection`  
-time in months since initial infection
-
-* `intensity`  
-level of infection intensity (high or low)
-
-* `immunity`  
-immunity 'counter'
-
-* `time_since_vaccination`  
-time since vaccination 'counter'
-
-* `slaughtered`  
-is pig slaughtered?
+<table>
+  <tr>
+    <td><code>age</code></td>
+    <td>Age of the pig in months</td>
+  </tr>
+  <tr>
+    <td><code>cysti</code></td>
+    <td>Is the pig infected with mature cysts?</td>
+  </tr>
+  <tr>
+    <td><code>cysti_immature</code></td>
+    <td>Is the pig infected with immature cysts?</td>
+  </tr>
+  <tr>
+    <td><code>time_since_infection</code></td>
+    <td>Time in months since initial infection</td>
+  </tr>
+  <tr>
+    <td><code>intensity</code></td>
+    <td>Level of infection intensity (high or low)</td>
+  </tr>
+  <tr>
+    <td><code>immunity</code></td>
+    <td>Immunity 'counter'</td>
+  </tr>
+  <tr>
+    <td><code>time_since_vaccination</code></td>
+    <td>Time since vaccination 'counter'</td>
+  </tr>
+  <tr>
+    <td><code>slaughtered</code></td>
+    <td>Is the pig slaughtered?</td>
+  </tr>
+</table>
 
 #### Humans
 
-* `age`  
-age of the human in months
-
-* `sex`  
-sex of the human
-
-* `taenia`  
-is human infected with mature _Taenia_?
-
-* `taenia_immature`  
-is human infected with immature _Taenia_?
-
-* `time_since_infection`  
-time in months since initial infection
-
-* `environment`  
-is human environment contaminated?
-
-* `time_since_contamination`  
-time in months since environmental contamination 
+<table>
+  <tr>
+    <td><code>age</code></td>
+    <td>Age of the human in months</td>
+  </tr>
+  <tr>
+    <td><code>sex</code></td>
+    <td>Sex of the human</td>
+  </tr>
+  <tr>
+    <td><code>taenia</code></td>
+    <td>Is the human infected with mature _Taenia_?</td>
+  </tr>
+  <tr>
+    <td><code>taenia_immature</code></td>
+    <td>Is the human infected with immature _Taenia_?</td>
+  </tr>
+  <tr>
+    <td><code>time_since_infection</code></td>
+    <td>Time in months since initial infection</td>
+  </tr>
+  <tr>
+    <td><code>environment</code></td>
+    <td>Is the human environment contaminated?</td>
+  </tr>
+  <tr>
+    <td><code>time_since_contamination</code></td>
+    <td>Time in months since environmental contamination </td>
+  </tr>
+</table>
