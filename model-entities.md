@@ -50,11 +50,11 @@ The two main agents (model entities) in `cystiSim` are pigs and humans. Each of 
   </tr>
   <tr>
     <td><code>taenia</code></td>
-    <td>Is the human infected with mature _Taenia_?</td>
+    <td>Is the human infected with mature <i>Taenia</i>?</td>
   </tr>
   <tr>
     <td><code>taenia_immature</code></td>
-    <td>Is the human infected with immature _Taenia_?</td>
+    <td>Is the human infected with immature <i>Taenia</i>?</td>
   </tr>
   <tr>
     <td><code>time_since_infection</code></td>
