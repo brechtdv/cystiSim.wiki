@@ -54,5 +54,6 @@ do_oxf(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
 ##### Implementation
 
 ```r
-do_vac(x, efficacy, coverage, interval = 4, immunity = Inf, min.age = 0, max.age = Inf)
+do_vac(x, efficacy, coverage, interval = 4, immunity = Inf,
+       min.age = 0, max.age = Inf)
 ```
