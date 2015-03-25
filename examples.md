@@ -1,7 +1,7 @@
 Some examples to get you started:
 
-* [Single intervention](#Single-intervention)
-* [Single intervention (bis)](#Single-intervention-bis)
+* [Single intervention](#single-intervention)
+* [Single intervention (bis)](#single-intervention-bis)
 
 #### Single intervention
 
