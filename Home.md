@@ -1,4 +1,4 @@
-This is the home of the cystiSim Wiki. Click through to learn more about:
+This is the home of the `cystiSim` Wiki. Click through to learn more about:
 
 * [Model entities and state variables](https://github.com/brechtdv/cystiSim/wiki/model-entities)  
 The two main model entities (agents) in `cystiSim` are pigs and humans.
