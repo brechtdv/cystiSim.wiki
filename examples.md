@@ -1,7 +1,7 @@
 Some examples to get you started:
 
 * [Single intervention](#Single-intervention)
-* [Single intervention](#Single-intervention-bis)
+* [Single intervention (bis)](#Single-intervention-bis)
 
 #### Single intervention
 
@@ -30,7 +30,9 @@ mod <- do_mda(mod, efficacy = 0.70, coverage = 0.80)
 
 ## update the model 120 more cycles (=10 years)
 mod <- update(mod, 120)
+```
 
+```r
 ## plot the cycles
 plot(mod, from = 200, start = 40)
 ```
@@ -66,7 +68,4 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   update(240) %>%
   do_mda(efficacy = 0.70, coverage = 0.80) %>%
   update(120)
-
-## plot the cycles
-plot(mod, from = 200, start = 40)
 ```
