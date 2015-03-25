@@ -45,7 +45,7 @@ plot(mod, from = 200, start = 40)
 
 #### Single intervention (bis)
 
-You can obtain the same result in more concise way, using the [`magrittr`](http://cran.r-project.org/web/packages/magrittr/index.html) package
+You can obtain the same result in more concise way, using the [`magrittr`](http://cran.r-project.org/web/packages/magrittr/index.html) package.
 
 ```r
 ## load the packages
@@ -75,7 +75,7 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
 
 #### Combining interventions
 
-You can combine interventions in a natural way
+You can combine interventions in a natural way. In this example we will combine pig oxfendazole treatment and pig vaccination, and apply both interventions three consecutive times, with an interval of four months.
 
 ```r
 ## load the packages
