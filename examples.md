@@ -33,3 +33,5 @@ mod <- update(mod, 120)
 ## plot the cycles
 plot(mod, from = 200, start = 40)
 ```
+
+[[https://raw.githubusercontent.com/brechtdv/cystiSim-examples/master/fig/mda.png]]
