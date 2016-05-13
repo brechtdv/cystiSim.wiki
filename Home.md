@@ -13,7 +13,7 @@ Learn how pigs become infected.
 Learn how humans become infected.
 
 * [Interventions](https://github.com/brechtdv/cystiSim/wiki/05-interventions)  
-Three interventions are currently available: [human mass drug administration](https://github.com/brechtdv/cystiSim/wiki/05-interventions#human-mda), [pig mass drug administration](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-mda), [pig vaccination](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-vaccination) and combined [pig mda and vaccination](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-mda-vaccination). These interventions can be implemented alone or in combination.
+Three interventions are currently available: [human mass drug administration](https://github.com/brechtdv/cystiSim/wiki/05-interventions#human-mda), [pig mass drug administration](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-mda), [pig vaccination](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-vaccination) and combined [pig mda and vaccination](https://github.com/brechtdv/cystiSim/wiki/05-interventions#pig-mda-and-vaccination). These interventions can be implemented alone or in combination.
 
 * [Fit parameters](https://github.com/brechtdv/cystiSim/wiki/06-fit-parameters)  
 Find `cystiSim` parameters that reproduce an observed scenario.
