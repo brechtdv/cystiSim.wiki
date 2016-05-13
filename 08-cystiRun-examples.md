@@ -29,7 +29,7 @@ mod <- initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p)
 mod <- update(mod, 240)
 
 ## apply mass drug administration
-mod <- do_mda(mod, efficacy = 0.70, coverage = 0.80)
+mod <- do_man_mda(mod, efficacy = 0.70, coverage = 0.80)
 
 ## update the model 120 more cycles (=10 years)
 mod <- update(mod, 120)
@@ -69,7 +69,7 @@ e2p  <- 0.00028
 mod <-
 initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   update(240) %>%
-  do_mda(efficacy = 0.70, coverage = 0.80) %>%
+  do_man_mda(efficacy = 0.70, coverage = 0.80) %>%
   update(120)
 ```
 
@@ -103,18 +103,18 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   update(240) %>%
 
   ## treatment rounds
-  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
-  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   update(4) %>%
 
-  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
-  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   update(4) %>%
 
-  do_oxf(efficacy = 1.00, coverage = 0.80) %>%
-  do_vac(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   ## final update
   update(120)
