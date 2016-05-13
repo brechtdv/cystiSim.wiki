@@ -9,6 +9,7 @@ Immature and mature tapeworms present in previous cycle become one month older.
 At this stage, the decay of environmental contamination gets initiated.
 
 ##### 4 &mdash; exponential decay of environmental contamination
+The decay probability is set at 26.8%, resulting in an 80% reduction after 6 months. At 9 months, environmental contamination is set to zero.
 
 ##### 5 &mdash; new HT, based on slaughtered infectious pigs of previous cycle
 See [man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/man-to-pig-transmission).
