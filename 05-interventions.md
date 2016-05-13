@@ -178,7 +178,7 @@ do_pig_mda_vac(x, coverage, efficacy.mda, efficacy.vac,
   </tr>
   <tr>
     <td><code>min.age</code></td>
-    <td>Minimum age for interventions, in months. Defaults to <code>1</code> month.<td>
+    <td>Minimum age for interventions, in months. Defaults to <code>1</code> month.</td>
   </tr>
   <tr>
     <td><code>max.age</code></td>
