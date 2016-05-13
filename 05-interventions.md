@@ -5,7 +5,7 @@ Four interventions are currently available: [human mass drug administration](#hu
 ##### Implementation
 
 ```r
-do_mda_man(x, coverage, efficacy, min.age = 0, max.age = Inf)
+do_man_mda(x, coverage, efficacy, min.age = 0, max.age = Inf)
 ```
 
 ##### Arguments
@@ -46,7 +46,7 @@ do_mda_man(x, coverage, efficacy, min.age = 0, max.age = Inf)
 ##### Implementation
 
 ```r
-do_mda_pig(x, coverage, efficacy, immunity = 3, min.age = 1, max.age = Inf)
+do_pig_mda(x, coverage, efficacy, immunity = 3, min.age = 1, max.age = Inf)
 ```
 
 ##### Arguments
@@ -54,7 +54,7 @@ do_mda_pig(x, coverage, efficacy, immunity = 3, min.age = 1, max.age = Inf)
 <table>
   <tr>
     <td><code>x</code></td>
-    <td><code>cystiRun<code> object.</td>
+    <td><code>cystiRun</code> object.</td>
   </tr>
   <tr>
     <td><code>coverage</code></td>
@@ -91,7 +91,7 @@ do_mda_pig(x, coverage, efficacy, immunity = 3, min.age = 1, max.age = Inf)
 ##### Implementation
 
 ```r
-do_vac_pig(x, coverage, efficacy, immunity = Inf, interval = 4,
+do_pig_vac(x, coverage, efficacy, immunity = Inf, interval = 4,
            min.age = 1, max.age = Inf)
 ```
 
@@ -140,7 +140,7 @@ do_vac_pig(x, coverage, efficacy, immunity = Inf, interval = 4,
 ##### Implementation
 
 ```r
-do_mda_vac_pig(x, coverage, efficacy.mda, efficacy.vac,
+do_pig_mda_vac(x, coverage, efficacy.mda, efficacy.vac,
                immunity.mda = 3, immunity.vac = Inf, interval = 4,
                min.age = 1, max.age = Inf)
 ```
@@ -165,15 +165,15 @@ do_mda_vac_pig(x, coverage, efficacy.mda, efficacy.vac,
     <td>Presumed efficacy of vaccination, expressed as a decimal value.</td>
   </tr>
   <tr>
-    <td><code>immunity.mda<code></td>
+    <td><code>immunity.mda</code></td>
     <td>Presumed duration of immunity following drug treatment of an infected pig. Defaults to <code>3</code> months.</td>
   </tr>
   <tr>
-    <td><code>immunity.vac<code></td>
+    <td><code>immunity.vac</code></td>
     <td>Presumed duration of immunity following successful vaccination. Defaults to <code>Inf</code>.</td>
   </tr>
   <tr>
-    <td><code>interval<code></td>
+    <td><code>interval</code></td>
     <td>Maximum interval between two consecutive shots for immunity. Defaults to <code>4</code> months.</td>
   </tr>
   <tr>
