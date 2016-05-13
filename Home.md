@@ -7,10 +7,10 @@ The two main model entities (agents) in `cystiSim` are pigs and humans.
 `cystiSim` consists of 14 consecutive steps.
 
 * [Man to pig transmission](https://github.com/brechtdv/cystiSim/wiki/03-man-to-pig-transmission)  
-Learn how humans become infected.
+Learn how pigs become infected.
 
 * [Pig to man transmission](https://github.com/brechtdv/cystiSim/wiki/04-pig-to-man-transmission)  
-Learn how pigs become infected.
+Learn how humans become infected.
 
 * [Interventions](https://github.com/brechtdv/cystiSim/wiki/05-interventions)  
 Three interventions are currently available: [human mass drug administration](https://github.com/brechtdv/cystiSim/wiki/interventions#human-mda), [pig mass drug administration](https://github.com/brechtdv/cystiSim/wiki/interventions#pig-mda), [pig vaccination](https://github.com/brechtdv/cystiSim/wiki/interventions#pig-vaccination) and combined [pig mda and vaccination](https://github.com/brechtdv/cystiSim/wiki/interventions#pig-mda-vaccination). These interventions can be implemented alone or in combination.
