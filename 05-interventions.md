@@ -1,4 +1,4 @@
-Four interventions are currently available: [human mass drug administration](#human-mda) (eg, using praziquantel or niclosamide), [pig mass drug administration](#pig-mda) (eg, using oxfendazole), [pig vaccination](#pig-vaccination), and combined [pig mda and vaccination](#pig-mda-vaccination). These interventions can be implemented alone or in combination.
+Four interventions are currently available: [human mass drug administration](#human-mda) (eg, using praziquantel or niclosamide), [pig mass drug administration](#pig-mda) (eg, using oxfendazole), [pig vaccination](#pig-vaccination), and combined [pig mass drug administration and vaccination](#pig-mda-and-vaccination). These interventions can be implemented alone or in combination.
 
 #### Human MDA
 
@@ -49,7 +49,7 @@ do_mda_man(x, efficacy, coverage, min.age = 0, max.age = Inf)
 do_mda_pig(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
 ```
 
-#### Pig vaccination
+#### Pig Vaccination
 
 ##### Implementation
 
