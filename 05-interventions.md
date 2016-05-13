@@ -1,11 +1,11 @@
-Three interventions are currently available: [human mass drug administration](#human-mda), [pig oxfendazole treatment](#pig-oxfendazole-treatment), and [pig vaccination](#pig-vaccination). These interventions can be implemented alone or in combination.
+Four interventions are currently available: [human mass drug administration](#human-mda) (eg, using praziquantel or niclosamide), [pig mass drug administration](#pig-mda) (eg, using oxfendazole), [pig vaccination](#pig-vaccination), and combined [pig mda and vaccination](#pig-mda-vaccination). These interventions can be implemented alone or in combination.
 
 #### Human MDA
 
 ##### Implementation
 
 ```r
-do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
+do_mda_man(x, efficacy, coverage, min.age = 0, max.age = Inf)
 ```
 
 ##### Arguments
@@ -41,12 +41,12 @@ do_mda(x, efficacy, coverage, min.age = 0, max.age = Inf)
 * Time since infection set to zero
 * Time since contamination set to one: initiates decay of environmental contamination
 
-#### Pig oxfendazole treatment
+#### Pig MDA
 
 ##### Implementation
 
 ```r
-do_oxf(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
+do_mda_pig(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
 ```
 
 #### Pig vaccination
@@ -54,6 +54,16 @@ do_oxf(x, efficacy, coverage, immunity = 3, min.age = 0, max.age = Inf)
 ##### Implementation
 
 ```r
-do_vac(x, efficacy, coverage, interval = 4, immunity = Inf,
-       min.age = 0, max.age = Inf)
+do_vac_pig(x, efficacy, coverage, interval = 4, immunity = Inf,
+           min.age = 0, max.age = Inf)
+```
+
+
+#### Pig MDA and vaccination
+
+##### Implementation
+
+```r
+do_mda_vac_pig(x, efficacy, coverage, interval = 4, immunity = Inf,
+               min.age = 0, max.age = Inf)
 ```
