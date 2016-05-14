@@ -129,7 +129,7 @@ plot(mod, from = 200, start = 40)
 
 #### Advanced settings
 
-The [intervention functions](../05-intervention-functions) contain more advanced settings:
+The [intervention functions](https://github.com/brechtdv/cystiSim/wiki/05-interventions) contain more advanced settings:
 * min, max age
 * immunity duration pig drug treatment
 * immunity window pig vaccination
