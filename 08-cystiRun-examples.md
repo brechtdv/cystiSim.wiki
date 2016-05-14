@@ -129,8 +129,8 @@ plot(mod, from = 200, start = 40)
 
 #### Advanced settings
 
-The intervention functions contain more advanced settings:
+The [intervention functions](../05-intervention-functions) contain more advanced settings:
 * min, max age
-* immunity duration oxf treatment
-* immunity window vaccination
+* immunity duration pig drug treatment
+* immunity window pig vaccination
 * ...
