@@ -103,17 +103,17 @@ initiate(man_mbeya, pig_mbeya, ph2m, pl2m, m2p, e2p) %>%
   update(240) %>%
 
   ## treatment rounds
-  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_mda(efficacy = 1.00, coverage = 0.80) %>%
   do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   update(4) %>%
 
-  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_mda(efficacy = 1.00, coverage = 0.80) %>%
   do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   update(4) %>%
 
-  do_pig_oxf(efficacy = 1.00, coverage = 0.80) %>%
+  do_pig_mda(efficacy = 1.00, coverage = 0.80) %>%
   do_pig_vac(efficacy = 1.00, coverage = 0.80) %>%
 
   ## final update
